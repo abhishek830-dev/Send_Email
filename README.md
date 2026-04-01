@@ -182,8 +182,8 @@ Free to use for personal and commercial projects.
 
 ## Author
 
-Created with ❤️.
+Abhishek Garg
 
 ---
 
-**Happy Email Sending!** 🚀
+**Happy Email Sending!** 🚀 
